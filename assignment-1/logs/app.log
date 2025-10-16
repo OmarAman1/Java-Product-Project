@@ -1,0 +1,10 @@
+2025-10-16 12:17:04.629 INFO  [main] org.example.Main - Programmet startar
+2025-10-16 12:18:35.737 INFO  [main] org.example.Main - Programmet startar
+2025-10-16 12:29:21.329 INFO  [main] org.example.Main - Programmet startar
+2025-10-16 12:38:02.726 INFO  [main] org.example.Main - Programmet startar
+2025-10-16 12:40:02.857 INFO  [main] org.example.Main - Programmet startar
+2025-10-16 12:40:02.874 ERROR [main] org.example.Main - Price can not be less then 0
+2025-10-16 13:19:11.474 INFO  [main] org.example.Main - Program started
+2025-10-16 13:19:11.513 ERROR [main] org.example.Main - Price can not be less then 0
+2025-10-16 13:42:32.503 INFO  [main] org.example.Main - Program started
+2025-10-16 13:42:32.521 ERROR [main] org.example.Main - Price can not be less then 0
